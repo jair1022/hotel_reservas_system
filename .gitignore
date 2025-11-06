@@ -1,0 +1,20 @@
+cat > .gitignore << 'EOF'
+# Entorno virtual
+.venv/
+# Caché y temporales
+__pycache__/
+*.pyc
+.pytest_cache/
+# Archivos de cobertura
+htmlcov/
+.coverage
+# Base de datos local
+hotel_reservas.db
+# Archivos Excel y reportes temporales
+*.xlsx
+*.png
+*.html
+# Archivos de entorno
+.env
+.vscode/
+EOF
